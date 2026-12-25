@@ -63,7 +63,6 @@ section{padding:72px 0}
 .dark .check li::before{border-color:#f0cd86}
 .note{border-left:4px solid var(--ochre);background:#fdf6e6;padding:18px 20px;border-radius:0 10px 10px 0}.note>:last-child{margin-bottom:0}
 .small{font-size:14px;color:var(--muted)}.dark .small{color:#d5e1e6}
-.draft{background:#fdf6e6;border:1px dashed var(--ochre-dark);border-radius:10px;padding:14px 18px;font-size:15px}
 
 /* Tableaux */
 table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);font-size:15px}
