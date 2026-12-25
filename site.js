@@ -13,8 +13,9 @@ document.querySelectorAll("[data-powerbi]").forEach(btn => {
   const url = (window.LIENS_POWERBI || {})[btn.dataset.powerbi];
   if (!/^https:\/\//.test(url || "")) return;
   const a = document.createElement("a");
-  a.className = "btn"; a.href = url; a.target = "_blank"; a.rel = "noopener";
-  a.textContent = "Voir une réalisation";
+  a.className = "demo-link"; a.href = url; a.target = "_blank"; a.rel = "noopener";
+  a.textContent = "Voir une réalisation ↗";
+  if (btn.nextElementSibling?.className === "demo-note") btn.nextElementSibling.remove();
   btn.replaceWith(a);
 });
 
@@ -53,3 +54,9 @@ if (form) {
     } finally { send.disabled = false; }
   });
 }
+
+// Apparition progressive des blocs
+const observer = new IntersectionObserver(entries => entries.forEach(e => {
+  if (e.isIntersecting) { e.target.classList.add("show"); observer.unobserve(e.target); }
+}), { threshold: .05 });
+document.querySelectorAll(".reveal").forEach(el => observer.observe(el));
