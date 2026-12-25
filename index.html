@@ -1,383 +1,124 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Formations pratiques en petits groupes sur Excel, SQL, Power BI et Statistiques.">
-    <title>DATABUSINESS | Naisia Amvoula</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AMVOULA NAISIA | Data Analytics &amp; Business Intelligence</title>
+<meta name="description" content="Formations Data Analyst, spécialisations Excel, SQL, Power BI, Python et IA, et conseil en Business Intelligence pour les entreprises.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="top"><div class="wrap nav">
+<a class="logo" href="index.html">AMVOULA NAISIA<small>De la donnée à la décision.</small></a>
+<button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav class="links" id="nav" aria-label="Menu principal">
+<a href="a-la-une.html">À la une</a>
+<details class="sub"><summary>Formations</summary><div>
+<a href="foundations.html">Data Analyst Foundations</a>
+<a href="advanced.html">Data Analyst Advanced</a>
+<a href="formations-a-la-carte.html">Data à la carte</a>
+</div></details>
+<a href="conseil-bi.html">Entreprises</a>
+<a href="#tests">Test</a>
+<a href="#apropos">À propos</a>
+<a class="btn" href="#contact">Contact</a>
+</nav></div></header>
+<main id="contenu">
 
-    <!-- Header / Navigation -->
-    <header class="main-header">
-        <div class="container header-container">
-            <a href="#" class="logo">DATA<span>BUSINESS</span></a>
-            <button class="mobile-toggle" aria-label="Ouvrir le menu" aria-expanded="false">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
-            </button>
-            <nav class="main-nav">
-                <ul>
-                    
-                    <li><a href="atelier-excel.html">Atelier Excel</a></li>
-                    <li><a href="#courses">Formations</a></li>
-                    <li><a href="#advantages">Méthode</a></li>
-                    <li><a href="#packs">Packs</a></li>
-                    <li><a href="#contact" class="btn-nav">Réserver une place</a></li>
-                    
-                    <li><a href="#" class="btn-nav">QUI SUI JE</a></li>
-                    
-                </ul>
-            </nav>
-        </div>
-    </header>
+<section class="hero" id="accueil"><div class="wrap split"><div>
+<p class="kicker">Data Analytics, Business Intelligence, formation et conseil</p>
+<h1>La donnée ne vaut pas seulement par ce qu'elle contient. Elle vaut par ce qu'elle permet de comprendre et de décider.</h1>
+<p class="lead">Je partage des analyses, des méthodes et des connaissances pour rendre la Data accessible, développer les compétences analytiques et aider les organisations à mieux exploiter leurs données.</p>
+<div class="actions"><a class="btn" href="#formations">Découvrir les formations</a><a class="btn line" href="?objet=entreprise#contact">Présenter mon projet</a></div>
+</div><div class="example" aria-labelledby="ex-t"><p class="kicker" id="ex-t">Exemple fictif : un chiffre, deux lectures</p>
+<p class="big">+8 %</p><p>Le chiffre d'affaires progresse. Bonne nouvelle ?</p>
+<ul class="bars"><li class="hot"><span>Ouest</span><i style="width:100%"></i><span>+29 %</span></li><li><span>Nord</span><i style="width:3.5%"></i><span>+1 %</span></li><li><span>Sud</span><i style="width:3.5%"></i><span>+1 %</span></li><li><span>Est</span><i style="width:3.5%"></i><span>+1 %</span></li></ul>
+<p><b>Presque toute la hausse vient d'une seule région.</b> La vraie question devient : que se passe-t-il à l'Ouest ?</p><p class="small">Quatre régions de poids égal au départ.</p></div></div></section>
 
-    <main>
-        <!-- Hero Section Épurée -->
-        <section class="hero">
-            <div class="container hero-container">
-                <div class="hero-content reveal">
-                    <span class="badge">Session ouverte</span>
-                    <h1>Devenez autonome en <br><span>Analyse de Données</span></h1>
-                    <p class="hero-subtitle">Formations structurées en petits groupes de 3 personnes maximum pour maîtriser Excel, SQL, Power BI et les statistiques appliquées.</p>
-                    
-                    <div class="hero-quick-infos">
-                        <div class="info-tag">3 personnes max.</div>
-                        <div class="info-tag">Cas réels métier</div>
-                        <div class="info-tag">Suivi personnalisé</div>
-                    </div>
+<section><div class="wrap grid3">
+<article class="card orient petrol"><h3>APPRENDRE</h3><p>Deux parcours de 12 semaines et cinq spécialisations pour apprendre à analyser, pas simplement à manipuler des outils.</p><p class="push"><a class="more" href="#formations">Voir les formations</a></p></article>
+<article class="card orient teal"><h3>COMPRENDRE</h3><p>Des décryptages et des conseils pour lire un chiffre, choisir un indicateur et éviter les conclusions hâtives.</p><p class="push"><a class="more" href="a-la-une.html">Lire À la une</a></p></article>
+<article class="card orient ochre"><h3>PILOTER</h3><p>Un accompagnement des entreprises pour fiabiliser leurs données, suivre leurs performances et décider.</p><p class="push"><a class="more" href="conseil-bi.html">Voir les prestations</a></p></article>
+</div></section>
 
-                    <div class="hero-actions">
-                        <a href="https://wa.me/33745709500" class="btn btn-primary">S'inscrire maintenant</a>
-                        <a href="#courses" class="btn btn-secondary">Voir le catalogue</a>
-                    </div>
-                </div>
-            </div>
-        </section>
+<section class="dark" id="vision"><div class="wrap"><div class="head"><p class="kicker">Ma vision de la Data</p><h2>Un chiffre n'est pas encore une réponse.</h2><p class="lead">Il faut savoir d'où il vient, ce qu'il mesure et ce qu'il ne dit pas. C'est ce passage, de la donnée à la décision, que j'enseigne et que je pratique.</p></div>
+<div class="grid3">
+<div><h3>Le chiffre</h3><p>« Le chiffre d'affaires progresse de 8 %. » Il est exact, mais il ne dit pas quoi faire.</p></div>
+<div><h3>L'information</h3><p>« La hausse vient presque entièrement d'une seule région. » Le résultat est expliqué et situé.</p></div>
+<div><h3>La base de décision</h3><p>« Comprendre ce qui fonctionne à l'Ouest avant de fixer les objectifs nationaux. » Il y a une piste à examiner.</p></div>
+</div></div></section>
 
-        <!-- Bloc d'information d'urgence -->
-        <section id="urgency" class="urgency-banner reveal">
-            <div class="container banner-flex">
-                <div class="banner-text">
-                    <h3>Places limitées</h3>
-                    <p>Pour garantir un accompagnement de qualité, chaque module est strictement limité à <strong>3 apprenants simultanés</strong>. Les inscriptions ferment dès que les places sont attribuées.</p>
-                </div>
-            </div>
-        </section>
+<section id="actualites"><div class="wrap"><div class="head"><h2>À la une</h2><p class="lead">Un chiffre peut être juste et mener à une mauvaise décision. Je décrypte ici les indicateurs, les méthodes et les outils qui aident à mieux lire une activité.</p></div>
+<div class="grid2">
+<article class="card teal"><span class="tag">Décryptage métier</span><h3>Votre chiffre d'affaires augmente : cela signifie-t-il forcément que votre activité est plus rentable ?</h3><p>Volume, prix, coûts : ce que le chiffre d'affaires ne dit pas.</p><p class="push"><a class="more" href="article-chiffre-affaires-rentabilite.html">Lire l'article</a></p></article>
+<article class="card ochre"><span class="tag">Conseil pratique</span><h3>Pourquoi un tableau de bord peut être beau mais inutile pour décider</h3><p>Partir de la décision à prendre, pas du graphique à dessiner.</p><p class="push"><a class="more" href="article-tableau-de-bord-utile.html">Lire l'article</a></p></article>
+</div><p class="actions"><a class="more" href="a-la-une.html">Voir toute la rubrique</a></p></div></section>
 
-        <!-- Section Formations -->
-        <section id="courses" class="courses section-padding bg-light">
-            <div class="container">
-                <div class="section-header text-center reveal">
-                    <h2 class="section-title">Modules de Formation</h2>
-                    <p class="section-subtitle">Des blocs de compétences ciblés pour aller droit à l'essentiel, quel que soit votre niveau actuel.</p>
-                </div>
+<section class="soft" id="formations"><div class="wrap"><div class="head"><h2>Quelle formation vous correspond ?</h2><p class="lead">Partez de votre point de départ. Les outils arrivent ensuite, quand le projet en a besoin.</p></div>
+<div class="grid3">
+<article class="card petrol"><span class="tag">Vous débutez</span><h3>Data Analyst Foundations</h3><p>Douze semaines pour acquérir une méthode et mener une première analyse complète.</p><p class="push"><a class="more" href="foundations.html">Découvrir le parcours</a></p></article>
+<article class="card teal"><span class="tag">Vous avez des bases</span><h3>Data Analyst Advanced</h3><p>Douze semaines pour traiter des demandes plus complexes et défendre vos conclusions.</p><p class="push"><a class="more" href="advanced.html">Découvrir le parcours</a></p></article>
+<article class="card ochre"><span class="tag">Vous visez une compétence</span><h3>Data à la carte</h3><p>Excel, SQL, Power BI, Python ou intelligence artificielle, à partir d'un projet concret.</p><p class="push"><a class="more" href="formations-a-la-carte.html">Choisir une spécialisation</a></p></article>
+</div></div></section>
 
-                <!-- Onglets de filtrage -->
-                <div class="tabs-container reveal">
-                    <button class="tab-btn active" data-target="all">Tous les modules</button>
-                    <button class="tab-btn" data-target="excel">Excel</button>
-                    <button class="tab-btn" data-target="sql">SQL</button>
-                    <button class="tab-btn" data-target="powerbi">Power BI</button>
-                    <button class="tab-btn" data-target="stats">Statistiques</button>
-                </div>
+<section id="tests"><div class="wrap split"><div><div class="head"><p class="kicker">Test d'orientation</p><h2>La Data est-elle faite pour vous ?</h2><p class="lead">24 questions pour savoir si les métiers de la Data correspondent à vos centres d'intérêt.</p></div>
+<div class="actions"><a class="btn" href="quiz-01.html">Commencer le test</a></div></div>
+<ul class="check"><li>Un score sur six dimensions, de la curiosité à l'aide à la décision</li><li>Des compétences à explorer et des exercices pour commencer</li><li>Des pistes de métiers et une feuille de route</li><li>Un bilan à imprimer ou à enregistrer en PDF</li></ul>
+</div></section>
 
-                <div class="courses-grid">
-                    <!-- EXCEL DEBUTANT -->
-                    <article class="course-card reveal" data-category="excel">
-                        <div class="card-top">
-                            <span class="tag-cat tag-excel">Excel</span>
-                            <h3>Excel Débutant</h3>
-                            <p class="desc">Bases fondamentales de l'outil appliquées pas-à-pas à l'analyse de données métiers.</p>
-                        </div>
-                        <div class="card-meta">
-                            <div class="meta-item">Durée : <strong>2 séances</strong></div>
-                            <div class="meta-item">Statut : <strong>Disponible</strong></div>
-                        </div>
-                        <div class="card-bottom">
-                            <div class="price-box">69 €</div>
-                            <a href="https://wa.me/33745709500" class="btn btn-card" data-select="Excel Débutant">Sélectionner</a>
-                        </div>
-                    </article>
+<section class="soft" id="entreprises"><div class="wrap split"><div><div class="head"><p class="kicker">Pour les entreprises</p><h2>Vos données peuvent vous aider à mieux piloter votre activité.</h2><p class="lead">J'accompagne les PME et les grandes entreprises, de l'analyse des performances à l'aide à la décision.</p></div>
+<ul class="check"><li><a href="conseil-bi.html#performance">Performance commerciale et financière</a></li><li><a href="conseil-bi.html#tableaux">Tableaux de bord et reporting</a></li><li><a href="conseil-bi.html#qualite">Audit et qualité des données</a></li><li><a href="conseil-bi.html#etudes">Études et analyses métier</a></li><li><a href="conseil-bi.html#reporting">Optimisation du reporting</a></li><li><a href="conseil-bi.html#decision">Aide à la décision</a></li></ul>
+<div class="actions"><a class="btn" href="conseil-bi.html">Voir les prestations</a></div></div>
+<img class="poster" src="site_amvoula_assets/bi-consulting-entreprises.webp" width="1536" height="1024" loading="lazy" alt="Affiche de l'offre Data Analytics et Business Intelligence : six solutions, deux formats d'intervention, trois modalités et trois modes de facturation"></div></section>
 
-                    <!-- EXCEL INTERMEDIAIRE -->
-                    <article class="course-card reveal" data-category="excel">
-                        <div class="card-top">
-                            <span class="tag-cat tag-excel">Excel</span>
-                            <h3>Excel Intermédiaire</h3>
-                            <p class="desc">Maîtrise des fonctions complexes, tableaux croisés dynamiques (TCD) et préparation des données.</p>
-                        </div>
-                        <div class="card-meta">
-                            <div class="meta-item">Durée : <strong>3 séances</strong></div>
-                            <div class="meta-item">Statut : <strong>Disponible</strong></div>
-                        </div>
-                        <div class="card-bottom">
-                            <div class="price-box">99 €</div>
-                            <a href="https://wa.me/33745709500" class="btn btn-card" data-select="Excel Intermédiaire">Sélectionner</a>
-                        </div>
-                    </article>
+<section id="realisations"><div class="wrap"><div class="head"><h2>Réalisations</h2><p class="lead">Des démonstrations Power BI accompagneront chaque prestation. Elles s'ouvriront ici dès leur mise en ligne.</p></div>
+<div class="grid3">
+<article class="card"><h3>Performance commerciale et financière</h3><p>Ventes, écarts et rentabilité.</p><div class="push"><button class="btn" type="button" disabled data-powerbi="performance">Voir une réalisation (bientôt disponible)</button></div></article>
+<article class="card"><h3>Tableaux de bord et reporting</h3><p>Suivi des indicateurs clés.</p><div class="push"><button class="btn" type="button" disabled data-powerbi="tableaux">Voir une réalisation (bientôt disponible)</button></div></article>
+<article class="card"><h3>Audit et qualité des données</h3><p>Diagnostic et fiabilisation.</p><div class="push"><button class="btn" type="button" disabled data-powerbi="qualite">Voir une réalisation (bientôt disponible)</button></div></article>
+</div></div></section>
 
-                    <!-- SQL DEBUTANT -->
-                    <article class="course-card reveal" data-category="sql">
-                        <div class="card-top">
-                            <span class="tag-cat tag-sql">SQL</span>
-                            <h3>SQL Débutant</h3>
-                            <p class="desc">Introduction aux bases de données relationnelles et requêtes d'extraction de données fondamentales.</p>
-                        </div>
-                        <div class="card-meta">
-                            <div class="meta-item">Durée : <strong>3 séances</strong></div>
-                            <div class="meta-item">Statut : <strong>Disponible</strong></div>
-                        </div>
-                        <div class="card-bottom">
-                            <div class="price-box">99 €</div>
-                            <a href="https://wa.me/33745709500" class="btn btn-card" data-select="SQL Débutant">Sélectionner</a>
-                        </div>
-                    </article>
+<section class="soft" id="apropos"><div class="wrap split"><img class="about-photo" src="site_amvoula_assets/amvoula-naisia.webp" width="1086" height="1448" loading="lazy" alt="Portrait d'Amvoula Naisia">
+<div><div class="head"><p class="kicker">À propos</p><h2>Amvoula Naisia</h2><p class="lead">Analyste de données, formatrice et consultante en Business Intelligence.</p></div>
+<p>Ma passion est de transformer les données en analyses, visualisations et tableaux de bord utiles à la prise de décision.</p>
+<p>À travers mes formations, je souhaite rendre la Data compréhensible, accessible et exploitable, en reliant les outils aux problématiques métier et aux situations concrètes.</p>
+<p>Avec les entreprises, je pars toujours de la même question : quelle décision souhaitez-vous éclairer ?</p>
+<div class="actions"><a class="btn line" href="https://www.linkedin.com/in/amvoula-naisia/" target="_blank" rel="noopener">LinkedIn</a><a class="btn line" href="https://www.tiktok.com/@amvoula_naisia" target="_blank" rel="noopener">TikTok</a></div></div></div></section>
 
-                    <!-- SQL INTERMEDIAIRE -->
-                    <article class="course-card reveal" data-category="sql">
-                        <div class="card-top">
-                            <span class="tag-cat tag-sql">SQL</span>
-                            <h3>SQL Intermédiaire</h3>
-                            <p class="desc">Jointures complexes, sous-requêtes, fonctions d'agrégation et logique d'optimisation d'analyses.</p>
-                        </div>
-                        <div class="card-meta">
-                            <div class="meta-item">Durée : <strong>4 séances</strong></div>
-                            <div class="meta-item">Statut : <strong>Disponible</strong></div>
-                        </div>
-                        <div class="card-bottom">
-                            <div class="price-box">149 €</div>
-                            <a href="https://wa.me/33745709500" class="btn btn-card" data-select="SQL Intermédiaire">Sélectionner</a>
-                        </div>
-                    </article>
+<section id="ressources"><div class="wrap"><div class="head"><h2>Brochures et catalogue à télécharger</h2></div>
+<div class="grid3">
+<article class="card"><h3>Data Analyst Foundations</h3><p>Parcours débutant.</p><div class="push"><button class="btn" type="button" disabled>Brochure bientôt disponible</button></div></article>
+<article class="card"><h3>Data Analyst Advanced</h3><p>Parcours avancé, PDF.</p><div class="push"><a class="btn line" href="site_amvoula_assets/brochure-advanced.pdf" download>Télécharger la brochure</a></div></article>
+<article class="card"><h3>Data à la carte</h3><p>Les cinq spécialisations, PDF.</p><div class="push"><a class="btn line" href="site_amvoula_assets/catalogue-formations-data-a-la-carte.pdf" download>Télécharger le catalogue</a></div></article>
+</div></div></section>
 
-                    <!-- POWER BI DEBUTANT -->
-                    <article class="course-card reveal" data-category="powerbi">
-                        <div class="card-top">
-                            <span class="tag-cat tag-bi">Power BI</span>
-                            <h3>Power BI Débutant</h3>
-                            <p class="desc">Prise en main de l'interface, connexion aux sources de données et création de visuels de base.</p>
-                        </div>
-                        <div class="card-meta">
-                            <div class="meta-item">Durée : <strong>3 séances</strong></div>
-                            <div class="meta-item">Statut : <strong>Disponible</strong></div>
-                        </div>
-                        <div class="card-bottom">
-                            <div class="price-box">99 €</div>
-                            <a href="https://wa.me/33745709500" class="btn btn-card" data-select="Power BI Débutant">Sélectionner</a>
-                        </div>
-                    </article>
-
-                    <!-- POWER BI INTERMEDIAIRE -->
-                    <article class="course-card reveal" data-category="powerbi">
-                        <div class="card-top">
-                            <span class="tag-cat tag-bi">Power BI</span>
-                            <h3>Power BI Intermédiaire</h3>
-                            <p class="desc">Modélisation de données, schémas en étoile et mise en œuvre des premières mesures en DAX.</p>
-                        </div>
-                        <div class="card-meta">
-                            <div class="meta-item">Durée : <strong>4 séances</strong></div>
-                            <div class="meta-item">Statut : <strong>Disponible</strong></div>
-                        </div>
-                        <div class="card-bottom">
-                            <div class="price-box">149 €</div>
-                            <a href="https://wa.me/33745709500" class="btn btn-card" data-select="Power BI Intermédiaire">Sélectionner</a>
-                        </div>
-                    </article>
-
-                    <!-- STATISTIQUES -->
-                    <article class="course-card reveal" data-category="stats">
-                        <div class="card-top">
-                            <span class="tag-cat tag-stats">Statistiques</span>
-                            <h3>Statistiques pour l’Analyse</h3>
-                            <p class="desc">Principes et concepts statistiques indispensables pour interpréter correctement vos résultats.</p>
-                        </div>
-                        <div class="card-meta">
-                            <div class="meta-item">Durée : <strong>3 séances</strong></div>
-                            <div class="meta-item">Statut : <strong>Disponible</strong></div>
-                        </div>
-                        <div class="card-bottom">
-                            <div class="price-box">79 €</div>
-                            <a href="https://wa.me/33745709500" class="btn btn-card" data-select="Statistiques pour l'Analyse de Données">Sélectionner</a>
-                        </div>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <!-- Section Méthode (sans icônes) -->
-        <section id="advantages" class="advantages section-padding">
-            <div class="container">
-                <div class="section-header text-center reveal">
-                    <h2 class="section-title">Une approche centrée sur la pratique</h2>
-                    <p class="section-subtitle">Des conditions de travail optimales pour acquérir des compétences directement opérationnelles.</p>
-                </div>
-
-                <div class="advantages-grid">
-                    <div class="adv-item reveal">
-                        <h3>Effectifs réduits</h3>
-                        <p>3 personnes maximum par session pour assurer un suivi individuel et répondre précisément à vos blocages.</p>
-                    </div>
-                    <div class="adv-item reveal">
-                        <h3>Cas réels d'entreprise</h3>
-                        <p>Pas d'exercices théoriques abstraits. Les ateliers s'appuient sur des problématiques concrètes du monde professionnel.</p>
-                    </div>
-                    <div class="adv-item reveal">
-                        <h3>Pratique immédiate</h3>
-                        <p>L'apprentissage passe par l'écriture directe de vos requêtes, fonctions et modèles de données lors de chaque séance.</p>
-                    </div>
-                    <div class="adv-item reveal">
-                        <h3>Documentation fournie</h3>
-                        <p>Vous conservez l'accès à l'ensemble des fichiers de travail, scripts types et supports construits ensemble.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Section Packs -->
-        <section id="packs" class="packs section-padding bg-light">
-            <div class="container">
-                <div class="section-header text-center reveal">
-                    <h2 class="section-title">Offres Groupées</h2>
-                    <p class="section-subtitle">Associez plusieurs compétences complémentaires pour un apprentissage complet.</p>
-                </div>
-
-                <div class="packs-grid">
-                    <div class="pack-card reveal">
-                        <h3>Pack Débutant Data Analyst</h3>
-                        <p class="pack-desc">Les bases techniques indispensables pour débuter et structurer vos premières analyses de données.</p>
-                        <ul class="pack-list">
-                            <li>Excel Débutant</li>
-                            <li>SQL Débutant</li>
-                            <li>Power BI Débutant</li>
-                            <li>Statistiques pour l'Analyse</li>
-                        </ul>
-                        <div class="pack-footer">
-                            <div class="pack-price">249 €</div>
-                            <a href="https://wa.me/33745709500" class="btn btn-action" data-select="Pack Débutant Data Analyst">Choisir ce pack</a>
-                        </div>
-                    </div>
-
-                    <div class="pack-card featured reveal">
-                        <h3>Pack Data Analyst Complet</h3>
-                        <p class="pack-desc">Le parcours complet pour acquérir une autonomie totale sur la chaîne de traitement et de visualisation.</p>
-                        <ul class="pack-list">
-                            <li>Excel Débutant + Intermédiaire</li>
-                            <li>SQL Débutant + Intermédiaire</li>
-                            <li>Power BI Débutant + Intermédiaire</li>
-                            <li>Module Statistiques Complet</li>
-                        </ul>
-                        <div class="pack-footer">
-                            <div class="pack-price">399 €</div>
-                            <a href="https://wa.me/33745709500" class="btn btn-action" data-select="Pack Data Analyst Complet">Choisir ce pack</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Section Inscription / Contact -->
-        <section id="contact" class="contact section-padding">
-            <div class="container grid-2">
-                <div class="contact-text reveal">
-                    <h2 class="section-title">Planifier vos séances</h2>
-                    <p class="lead">Pour toute question sur le programme ou pour organiser votre calendrier de formation, vous pouvez me contacter directement.</p>
-                    <p class="lead"><strong>Accompagnement privé :</strong> Des accompagnements privés et sur-mesure sont également possibles — <a href="contact.html">contactez-nous</a> pour un devis personnalisé.</p>
-                    
-                    <div class="direct-channels">
-                        <div class="channel-item">
-                            <div>
-                              <span>Téléphone & WhatsApp</span>
-                              <a href="33 7 45 70 95 00" style="text-decoration: none;">
-                              <strong>33 7 45 70 95 00</strong>
-                                
-                                
-                            </div>
-                        </div>
-                        <div class="channel-item">
-                            <div>
-                                <span>Adresse email</span>
-                                <strong>naisiaamvoula@gmail.com</strong>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="social-links">
-                        <p>Retrouvez-moi également sur les réseaux professionnels :</p>
-                        <div class="social-flex">
-                            <a href="https://www.linkedin.com/in/amvoula-naisia/" target="_blank" rel="noopener" class="social-btn ln">LinkedIn</a>
-                            <a href="https://tiktok.com/@amvoula_naisia" target="_blank" rel="noopener" class="social-btn tk">TikTok</a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="contact-form-holder reveal">
-                    <!-- L'action pointe vers l'API de Web3Forms -->
-<form id="booking-form" action="https://api.web3forms.com/submit" method="POST">
-    
-    <!-- TA CLÉ D'ACCÈS WEB3FORMS CONFIGURÉE -->
-    <input type="hidden" name="access_key" value="ae3072c4-99ee-4fed-8c5e-d42e689ca389">
-    
-    <!-- Personnalisation du sujet de l'e-mail que tu vas recevoir -->
-    <input type="hidden" name="subject" value="Nouvelle inscription / Contact depuis le Portfolio">
-
-    <div class="form-group">
-        <label for="fullname">Nom complet</label>
-        <input type="text" id="fullname" name="Nom" required>
-        <span class="error-msg">Ce champ est requis.</span>
-    </div>
-
-    <div class="form-group">
-        <label for="email">Adresse e-mail</label>
-        <input type="email" id="email" name="Email" required>
-        <span class="error-msg">Veuillez entrer un e-mail valide.</span>
-    </div>
-
-    <div class="form-group">
-        <label for="selectedcourse">Formule souhaitée</label>
-        <select id="selectedcourse" name="Formation_Choisie" required>
-            <option value="">-- Choisissez une option --</option>
-            <option value="Excel Avançé">Excel Débutant</option>
-            <option value="SQL Ecosystem">Excel Intermédiaire</option>
-            <option value="Power BI Mastery">SQL Débutant</option>
-            <option value="Excel Avançé">SQL Intermédiaire</option>
-            <option value="SQL Ecosystem">Power BI Débutant</option>
-            <option value="Power BI Mastery">Power BI Intermédiaire</option>
-            <option value="Power BI Mastery">Statistiques pour l’Analyse</option>
-        </select>
-        <span class="error-msg">Veuillez sélectionner une option.</span>
-    </div>
-
-    <div class="form-group">
-        <label for="message">Votre message</label>
-        <textarea id="message" name="Message" rows="5" required></textarea>
-        <span class="error-msg">Ce champ est requis.</span>
-    </div>
-
-    <button type="submit" class="btn-submit-form">Envoyer ma demande</button>
-    
-    <div id="status-alert" class="alert-box success">
-        Merci ! Votre message a bien été envoyé.
-    </div>
-</form>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer class="site-footer">
-        <div class="container text-center">
-            <p>&copy; 2026 DATA BUSINESS. Tous droits réservés.</p>
-        </div>
-    </footer>
-
-    <button id="scroll-top" aria-label="Remonter en haut">↑</button>
-
-    <script src="script.js"></script>
+<section class="dark" id="contact"><div class="wrap split top-align"><div><div class="head"><h2>Parlons de votre projet.</h2><p class="lead">Une formation à choisir, un besoin d'analyse ou de reporting ? Décrivez-moi votre situation.</p></div>
+<ul class="contacts"><li>E-mail : <a href="mailto:naisiaamvoula@gmail.com">naisiaamvoula@gmail.com</a></li><li>WhatsApp : <a href="https://wa.me/33745709500?text=Bonjour%2C%20je%20souhaite%20%C3%A9changer%20avec%20vous%20au%20sujet%20d%27une%20formation%20ou%20d%27un%20besoin%20BI." target="_blank" rel="noopener">+33 7 45 70 95 00</a></li><li>LinkedIn : <a href="https://www.linkedin.com/in/amvoula-naisia/" target="_blank" rel="noopener">Amvoula Naisia</a></li></ul></div>
+<form class="form" id="contact-form" action="https://api.web3forms.com/submit" method="POST">
+<input type="hidden" name="access_key" value="ae3072c4-99ee-4fed-8c5e-d42e689ca389"><input type="hidden" name="subject" value="Nouvelle demande depuis amvoulanaisia.com">
+<label>Votre nom<input required name="Nom" autocomplete="name"></label>
+<label>Votre adresse e-mail<input required type="email" name="Email" autocomplete="email"></label>
+<label>Objet de la demande<select required name="Objet"><option value="">Choisir un objet</option><option data-key="foundations">Data Analyst Foundations</option><option data-key="advanced">Data Analyst Advanced</option><option data-key="carte">Formation Data à la carte</option><option data-key="entreprise">Prestation entreprise / BI</option><option>Autre demande</option></select></label>
+<label>Votre message<textarea required name="Message"></textarea></label>
+<!-- MASQUÉ (information RGPD : à activer avec la page de confidentialité)
+<small>Vos données servent uniquement à répondre à votre demande. <a href="confidentialite.html">En savoir plus</a></small>
+-->
+<button class="btn" type="submit">Envoyer ma demande</button><div id="formmsg" role="status"></div></form></div></section>
+</main>
+<footer><div class="wrap foot">
+<div><p><b>AMVOULA NAISIA</b><br>De la donnée à la décision.</p><p>Data Analytics, Business Intelligence, formation et conseil.</p><p>© 2026</p></div>
+<div><b>Se former</b><a href="foundations.html">Foundations</a><a href="advanced.html">Advanced</a><a href="formations-a-la-carte.html">Data à la carte</a><a href="quiz-01.html">Test d'orientation</a></div>
+<div><b>Explorer</b><a href="a-la-une.html">À la une</a><a href="conseil-bi.html">Conseil BI</a><a href="atelier-excel.html">Atelier Excel (août 2026)</a>
+<!-- MASQUÉ (pages légales : à activer une fois les pages complétées)
+<a href="mentions-legales.html">Mentions légales</a><a href="confidentialite.html">Confidentialité</a>
+--></div>
+<div><b>Me suivre</b><a href="https://www.linkedin.com/in/amvoula-naisia/" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.tiktok.com/@amvoula_naisia" target="_blank" rel="noopener">TikTok</a><a href="mailto:naisiaamvoula@gmail.com">E-mail</a><a href="https://wa.me/33745709500" target="_blank" rel="noopener">WhatsApp</a></div>
+</div></footer>
+<script src="liens-powerbi.js"></script>
+<script src="site.js"></script>
 </body>
 </html>

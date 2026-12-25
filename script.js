@@ -156,6 +156,7 @@ if (bookingForm) {
     // --- Bouton de retour en haut ---
     const scrollBtn = document.getElementById('scroll-top');
     window.addEventListener('scroll', () => {
+        if (!scrollBtn) return;
         if (window.scrollY > 400) {
             scrollBtn.style.display = 'flex';
         } else {
