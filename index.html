@@ -1,383 +1,84 @@
-<!DOCTYPE html>
-<html lang="fr">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Formations pratiques en petits groupes sur Excel, SQL, Power BI et Statistiques.">
-    <title>DATABUSINESS | Naisia Amvoula</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
-</head>
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="AMVOULA NAISIA : formations Data Analyst, spécialisations Excel, SQL, Power BI, Python et IA, conseil en Data Analytics & Business Intelligence.">
+<title>AMVOULA NAISIA | Data Analytics & Business Intelligence</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--red:#c51e32;--deep:#861b2b;--ink:#252326;--ivory:#f7f3ef;--paper:#fffdfa;--muted:#77716f;--line:#e8e1dc;--teal:#478c8a;--blue:#244b66;--gold:#d5a64a;--rose:#d9c9c5}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:82px}body{margin:0;background:var(--paper);color:var(--ink);font:14px Manrope,Arial,sans-serif}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}.wrap{width:min(1160px,92%);margin:auto}
+header{height:76px;position:sticky;top:0;z-index:10;background:#fffdf0ed;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.nav{height:100%;display:flex;align-items:center;justify-content:space-between;gap:22px}.logo{font-weight:800;letter-spacing:.11em;font-size:15px}.logo small{display:block;text-align:center;font:italic 12px "DM Serif Display";letter-spacing:0;margin-top:3px}.links{display:flex;gap:18px;align-items:center;font-size:10px;font-weight:800}.links a{padding:9px 0}.links a:hover,.links a.active{color:var(--red)}.social-nav{display:flex;gap:10px;align-items:center;font-size:10px;font-weight:800}.social-nav a{border:1px solid var(--line);border-radius:50px;padding:8px 10px}.social-nav a:hover{color:var(--red);border-color:var(--red)}.navcta,.btn{border:0;border-radius:7px;background:var(--red);color:white;padding:12px 16px;font-weight:800;font-size:10px;display:inline-block;transition:.25s}.navcta:hover,.btn:hover{background:var(--deep);transform:translateY(-2px)}.menu{display:none;background:none;border:0;font-size:24px}
+.hero{background:linear-gradient(112deg,var(--ivory),#fffdfa 70%);padding:62px 0 52px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:420px;height:420px;border:1px solid #d8ccc5;border-radius:50%;right:-170px;top:-190px;box-shadow:0 0 0 35px #f7f3ef,0 0 0 36px #e9dfd9,0 0 0 75px #fffdfa}.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;position:relative;z-index:1}.eyebrow,.kicker{font-size:10px;letter-spacing:.16em;font-weight:800;text-transform:uppercase}.eyebrow:before{content:"";display:inline-block;width:36px;height:2px;background:var(--red);margin:0 12px 3px 0}.hero h1{font:clamp(42px,5.4vw,70px)/.98 "DM Serif Display";margin:22px 0 15px}.hero h1 span{color:var(--red)}.hero p{font-size:14px;line-height:1.85;color:#625b59;max-width:570px}.hero-actions{display:flex;gap:11px;flex-wrap:wrap;margin-top:24px}.btn.light{background:transparent;color:var(--ink);border:1px solid var(--ink)}.btn.whatsapp{background:#218b57}.btn.whatsapp:hover{background:#176d43}.path-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.path-actions .btn{font-size:9px;padding:11px 12px}.small-action{display:inline-block;margin-top:10px;font-size:10px;font-weight:800;color:var(--red)}.data-visual{height:360px;background:#e8eeeb;border:1px solid #d9e1dd;border-radius:16px;padding:22px;position:relative;box-shadow:18px 20px 0 #e9e1dc}.visual-top{display:flex;justify-content:space-between;font-size:9px;font-weight:800;color:#5a6662}.visual-top i{width:7px;height:7px;border-radius:50%;background:var(--teal);display:inline-block;margin-right:5px}.kpirow{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:20px 0}.kpi{background:#fff;border-radius:8px;padding:12px}.kpi small{display:block;font-size:8px;color:#777}.kpi b{font-size:20px;display:block;margin:5px 0}.kpi em{font-size:8px;color:var(--teal);font-style:normal}.chartarea{background:white;border-radius:8px;padding:14px;height:190px}.charttitle{font-size:9px;font-weight:800}.chart{height:140px;display:flex;align-items:end;gap:12px;border-bottom:1px solid #ddd;padding:8px 8px 0;margin-top:5px;background:repeating-linear-gradient(to bottom,transparent 0,transparent 33px,#edf0ed 34px)}.bar{flex:1;background:var(--teal);border-radius:4px 4px 0 0;position:relative;min-width:8px;animation:rise 1s ease both}.bar:nth-child(3n){background:var(--gold)}.bar:nth-child(5){background:var(--red)}@keyframes rise{from{height:0!important}to{}}.visual-note{position:absolute;right:-10px;bottom:15px;background:var(--ink);color:white;padding:10px 13px;border-radius:7px;font-size:9px;font-weight:800}
+section{padding:58px 0}.soft{background:var(--ivory)}.dark{background:var(--ink);color:white}.sectionhead{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:25px}.sectionhead h2{font:35px "DM Serif Display";margin:8px 0 0}.sectionhead p{font-size:11px;line-height:1.7;color:var(--muted);max-width:440px}.dark .sectionhead p{color:#c8c0bd}.kicker{color:var(--red)}.redline{width:42px;height:2px;background:var(--red);margin-top:13px}
+.newsgrid{display:grid;grid-template-columns:1.25fr .85fr .85fr;gap:14px}.news{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:white;transition:.3s}.news:hover,.tile:hover{transform:translateY(-4px);box-shadow:0 14px 28px #25232612}.newsart{height:150px;background:linear-gradient(135deg,#d9e7e4,#eee4df);display:grid;place-items:center;position:relative}.news:first-child .newsart{height:185px}.newsart strong{font-size:14px;letter-spacing:.13em;color:var(--blue);border:1px solid #fff;background:#ffffffa8;padding:18px;border-radius:7px}.newsbody{padding:16px}.meta{font-size:9px;color:#8b817c;font-weight:800;letter-spacing:.1em;text-transform:uppercase}.news h3{font:21px/1.15 "DM Serif Display";margin:9px 0}.news p{font-size:10px;line-height:1.7;color:#756e6b}.link{font-size:10px;font-weight:800;color:var(--red)}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.demo-link{display:inline-flex;align-items:center;gap:7px;margin-top:12px;padding:9px 12px;border:1px solid #478c8a;border-radius:6px;background:#edf3f1;color:#244b66;font:800 10px Manrope,Arial,sans-serif;opacity:.72;cursor:not-allowed}.demo-link:disabled{pointer-events:none}.demo-note{display:block;margin-top:6px;color:#8b817c;font-size:8px;letter-spacing:.03em}.demo-link:not(:disabled){cursor:pointer;opacity:1}.demo-link:not(:disabled):hover{background:#244b66;color:#fff;border-color:#244b66}.tile{background:white;border:1px solid var(--line);border-radius:12px;padding:21px;transition:.3s}.tileicon{height:38px;width:38px;border-radius:9px;background:#eaf0ed;color:var(--teal);display:grid;place-items:center;font-size:18px}.tile h3{font-size:14px;margin:14px 0 7px}.tile p{font-size:10px;line-height:1.7;color:#756e6b;min-height:48px}
+.quizbox{background:#fff;border-radius:13px;color:var(--ink);padding:24px;max-width:680px;margin:25px auto 0}.quizbox h3{font:24px "DM Serif Display";margin:9px 0}.answers{display:grid;gap:8px;margin:17px 0}.answer{border:1px solid var(--line);background:#fffdfa;text-align:left;border-radius:7px;padding:12px;font-size:10px}.answer:hover,.answer.selected{border-color:var(--red);background:#fbefed}.qfoot{display:flex;justify-content:space-between;align-items:center}.result{background:#edf4f1;color:#245d58;border-radius:8px;padding:13px;font-size:11px;line-height:1.7;margin-top:15px}
+.testimonials{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.quote{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px;position:relative}.quote:before{content:"“";font:48px "DM Serif Display";color:var(--rose);line-height:.7}.quote p{font:16px/1.5 "DM Serif Display";margin:8px 0 18px}.quote small{font-size:9px;color:#827a76}.quote .pending{font:10px Manrope;color:#827a76;background:var(--ivory);padding:8px;border-radius:6px;display:inline-block}
+.dashgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.dashcard{background:white;border:1px solid var(--line);border-radius:12px;overflow:hidden;color:var(--ink)}.dashmock{height:155px;background:#eef0ed;padding:13px;display:flex;gap:7px}.dside{width:22px;background:#303438;border-radius:4px}.dmain{flex:1;background:white;border-radius:4px;padding:9px}.dmetrics{display:flex;gap:6px}.dmetrics i{height:23px;background:#e6eeea;flex:1;border-radius:3px}.dchart{height:82px;display:flex;align-items:end;gap:6px;margin-top:8px;border-bottom:1px solid #ddd}.dchart i{flex:1;background:var(--teal);border-radius:3px 3px 0 0}.dchart i:nth-child(3n){background:var(--gold)}.dashcard b{display:block;padding:13px;font-size:10px}.dashcard small{display:block;padding:0 13px 13px;color:#817a77;font-size:9px}
+.pathgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.path{border:1px solid var(--line);border-radius:13px;padding:23px;background:white}.path .level{font-size:9px;color:var(--red);font-weight:800;letter-spacing:.13em}.path h3{font:26px "DM Serif Display";margin:10px 0}.path p,.path li{font-size:10px;line-height:1.7;color:#6e6764}.path ul{padding-left:17px}.path .btn{margin-top:12px}
+.aboutgrid{display:grid;grid-template-columns:.75fr 1.25fr;gap:30px;align-items:center}.aboutphoto{height:280px;background:linear-gradient(145deg,#d9c9c5,#dce7e4);border-radius:12px;display:grid;place-items:center;text-align:center;color:#51494a;font-size:11px;font-weight:800}.aboutcopy h2{font:34px "DM Serif Display";margin:8px 0}.aboutcopy p{font-size:11px;line-height:1.8;color:#6d6663}
+.resourcegrid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.resource{border:1px solid #494549;border-radius:10px;padding:17px;background:#302d31}.resource b{font-size:11px}.resource p{font-size:9px;color:#c7c0bd;line-height:1.6}.resource a{font-size:9px;color:#e3a1a7;font-weight:800}
+.contactgrid{display:grid;grid-template-columns:.8fr 1.2fr;gap:25px}.contactinfo h2{font:34px "DM Serif Display";margin:10px 0}.contactinfo p{font-size:11px;color:#6f6865;line-height:1.8}.form{background:var(--ivory);padding:22px;border-radius:12px;display:grid;gap:10px}.form input,.form textarea,.form select{width:100%;padding:12px;border:1px solid #ded5d0;border-radius:6px;background:white;font:11px Manrope}.form textarea{min-height:85px;resize:vertical}
+.footer{padding:28px 0;background:#eee8e3;color:#625b58;font-size:10px}.footrow{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;align-items:center}.footlinks{display:flex;gap:14px;flex-wrap:wrap}.footlinks a{font-weight:800}.footlinks a:hover{color:var(--red)}.contact-email{display:inline-block;margin:12px 0 16px;font-weight:800;color:var(--deep);text-decoration:underline;text-underline-offset:3px}.reveal{opacity:0;transform:translateY(17px);transition:opacity .65s ease,transform .65s ease}.reveal.show{opacity:1;transform:none}
+@media(max-width:850px){.links{display:none;position:absolute;top:76px;left:0;right:0;background:white;padding:18px 5%;flex-direction:column;align-items:flex-start}.links.open{display:flex}.menu{display:block}.navcta{display:none}.hero-grid,.aboutgrid,.contactgrid{grid-template-columns:1fr}.data-visual{height:320px}.newsgrid{grid-template-columns:1fr 1fr}.news:first-child{grid-column:span 2}.tiles,.testimonials,.dashgrid,.resourcegrid{grid-template-columns:1fr 1fr}.sectionhead{display:block}.pathgrid{grid-template-columns:1fr}}
+@media(max-width:560px){.hero{padding:42px 0}.hero h1{font-size:44px}.data-visual{height:300px}.newsgrid,.tiles,.testimonials,.dashgrid,.resourcegrid{grid-template-columns:1fr}.news:first-child{grid-column:auto}.sectionhead h2{font-size:30px}.section{padding:43px 0}.kpi b{font-size:16px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
+
+.offer-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;align-items:start}.offer-card{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 10px 28px #2523260a;transition:.25s}.offer-card:hover{transform:translateY(-4px);box-shadow:0 16px 34px #25232616}.offer-art{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:contain;background:#f7f3ef}.offer-copy{padding:18px 20px 21px}.offer-copy .level{font-size:9px;color:var(--red);font-weight:800;letter-spacing:.13em}.offer-copy h3{font:25px "DM Serif Display";margin:8px 0}.offer-copy p{font-size:11px;line-height:1.75;color:#6e6764;margin:0 0 14px}.offer-actions{display:flex;gap:8px;flex-wrap:wrap}.offer-actions .btn{font-size:9px;padding:11px 13px}.offer-wide{margin-top:24px;display:grid;grid-template-columns:1.1fr .9fr;gap:0;align-items:stretch}.offer-wide .offer-art{aspect-ratio:3/2;height:100%;object-fit:cover}.offer-wide .offer-copy{display:flex;flex-direction:column;justify-content:center;padding:26px}.offer-wide .offer-copy h3{font-size:27px}.offer-note{font-size:10px;color:var(--muted);line-height:1.7;margin-top:12px}@media(max-width:700px){.offer-grid,.offer-wide{grid-template-columns:1fr}.offer-wide .offer-art{aspect-ratio:3/2}.offer-copy{padding:15px}.offer-copy h3{font-size:22px}}
+/* En-tête mobile : le logo reste sur une ligne, les réseaux restent accessibles dans le pied de page */
+.logo{white-space:nowrap}@media(max-width:560px){.social-nav{display:none}}
+@media(max-width:1100px){.links{display:none;position:absolute;top:76px;left:0;right:0;background:white;padding:18px 5%;flex-direction:column;align-items:flex-start}.links.open{display:flex}.menu{display:block}}
+</style></head>
 <body>
-
-    <!-- Header / Navigation -->
-    <header class="main-header">
-        <div class="container header-container">
-            <a href="#" class="logo">DATA<span>BUSINESS</span></a>
-            <button class="mobile-toggle" aria-label="Ouvrir le menu" aria-expanded="false">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
-            </button>
-            <nav class="main-nav">
-                <ul>
-                    
-                    <li><a href="atelier-excel.html">Atelier Excel</a></li>
-                    <li><a href="#courses">Formations</a></li>
-                    <li><a href="#advantages">Méthode</a></li>
-                    <li><a href="#packs">Packs</a></li>
-                    <li><a href="#contact" class="btn-nav">Réserver une place</a></li>
-                    
-                    <li><a href="#" class="btn-nav">QUI SUI JE</a></li>
-                    
-                </ul>
-            </nav>
-        </div>
-    </header>
-
-    <main>
-        <!-- Hero Section Épurée -->
-        <section class="hero">
-            <div class="container hero-container">
-                <div class="hero-content reveal">
-                    <span class="badge">Session ouverte</span>
-                    <h1>Devenez autonome en <br><span>Analyse de Données</span></h1>
-                    <p class="hero-subtitle">Formations structurées en petits groupes de 3 personnes maximum pour maîtriser Excel, SQL, Power BI et les statistiques appliquées.</p>
-                    
-                    <div class="hero-quick-infos">
-                        <div class="info-tag">3 personnes max.</div>
-                        <div class="info-tag">Cas réels métier</div>
-                        <div class="info-tag">Suivi personnalisé</div>
-                    </div>
-
-                    <div class="hero-actions">
-                        <a href="https://wa.me/33745709500" class="btn btn-primary">S'inscrire maintenant</a>
-                        <a href="#courses" class="btn btn-secondary">Voir le catalogue</a>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Bloc d'information d'urgence -->
-        <section id="urgency" class="urgency-banner reveal">
-            <div class="container banner-flex">
-                <div class="banner-text">
-                    <h3>Places limitées</h3>
-                    <p>Pour garantir un accompagnement de qualité, chaque module est strictement limité à <strong>3 apprenants simultanés</strong>. Les inscriptions ferment dès que les places sont attribuées.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- Section Formations -->
-        <section id="courses" class="courses section-padding bg-light">
-            <div class="container">
-                <div class="section-header text-center reveal">
-                    <h2 class="section-title">Modules de Formation</h2>
-                    <p class="section-subtitle">Des blocs de compétences ciblés pour aller droit à l'essentiel, quel que soit votre niveau actuel.</p>
-                </div>
-
-                <!-- Onglets de filtrage -->
-                <div class="tabs-container reveal">
-                    <button class="tab-btn active" data-target="all">Tous les modules</button>
-                    <button class="tab-btn" data-target="excel">Excel</button>
-                    <button class="tab-btn" data-target="sql">SQL</button>
-                    <button class="tab-btn" data-target="powerbi">Power BI</button>
-                    <button class="tab-btn" data-target="stats">Statistiques</button>
-                </div>
-
-                <div class="courses-grid">
-                    <!-- EXCEL DEBUTANT -->
-                    <article class="course-card reveal" data-category="excel">
-                        <div class="card-top">
-                            <span class="tag-cat tag-excel">Excel</span>
-                            <h3>Excel Débutant</h3>
-                            <p class="desc">Bases fondamentales de l'outil appliquées pas-à-pas à l'analyse de données métiers.</p>
-                        </div>
-                        <div class="card-meta">
-                            <div class="meta-item">Durée : <strong>2 séances</strong></div>
-                            <div class="meta-item">Statut : <strong>Disponible</strong></div>
-                        </div>
-                        <div class="card-bottom">
-                            <div class="price-box">69 €</div>
-                            <a href="https://wa.me/33745709500" class="btn btn-card" data-select="Excel Débutant">Sélectionner</a>
-                        </div>
-                    </article>
-
-                    <!-- EXCEL INTERMEDIAIRE -->
-                    <article class="course-card reveal" data-category="excel">
-                        <div class="card-top">
-                            <span class="tag-cat tag-excel">Excel</span>
-                            <h3>Excel Intermédiaire</h3>
-                            <p class="desc">Maîtrise des fonctions complexes, tableaux croisés dynamiques (TCD) et préparation des données.</p>
-                        </div>
-                        <div class="card-meta">
-                            <div class="meta-item">Durée : <strong>3 séances</strong></div>
-                            <div class="meta-item">Statut : <strong>Disponible</strong></div>
-                        </div>
-                        <div class="card-bottom">
-                            <div class="price-box">99 €</div>
-                            <a href="https://wa.me/33745709500" class="btn btn-card" data-select="Excel Intermédiaire">Sélectionner</a>
-                        </div>
-                    </article>
-
-                    <!-- SQL DEBUTANT -->
-                    <article class="course-card reveal" data-category="sql">
-                        <div class="card-top">
-                            <span class="tag-cat tag-sql">SQL</span>
-                            <h3>SQL Débutant</h3>
-                            <p class="desc">Introduction aux bases de données relationnelles et requêtes d'extraction de données fondamentales.</p>
-                        </div>
-                        <div class="card-meta">
-                            <div class="meta-item">Durée : <strong>3 séances</strong></div>
-                            <div class="meta-item">Statut : <strong>Disponible</strong></div>
-                        </div>
-                        <div class="card-bottom">
-                            <div class="price-box">99 €</div>
-                            <a href="https://wa.me/33745709500" class="btn btn-card" data-select="SQL Débutant">Sélectionner</a>
-                        </div>
-                    </article>
-
-                    <!-- SQL INTERMEDIAIRE -->
-                    <article class="course-card reveal" data-category="sql">
-                        <div class="card-top">
-                            <span class="tag-cat tag-sql">SQL</span>
-                            <h3>SQL Intermédiaire</h3>
-                            <p class="desc">Jointures complexes, sous-requêtes, fonctions d'agrégation et logique d'optimisation d'analyses.</p>
-                        </div>
-                        <div class="card-meta">
-                            <div class="meta-item">Durée : <strong>4 séances</strong></div>
-                            <div class="meta-item">Statut : <strong>Disponible</strong></div>
-                        </div>
-                        <div class="card-bottom">
-                            <div class="price-box">149 €</div>
-                            <a href="https://wa.me/33745709500" class="btn btn-card" data-select="SQL Intermédiaire">Sélectionner</a>
-                        </div>
-                    </article>
-
-                    <!-- POWER BI DEBUTANT -->
-                    <article class="course-card reveal" data-category="powerbi">
-                        <div class="card-top">
-                            <span class="tag-cat tag-bi">Power BI</span>
-                            <h3>Power BI Débutant</h3>
-                            <p class="desc">Prise en main de l'interface, connexion aux sources de données et création de visuels de base.</p>
-                        </div>
-                        <div class="card-meta">
-                            <div class="meta-item">Durée : <strong>3 séances</strong></div>
-                            <div class="meta-item">Statut : <strong>Disponible</strong></div>
-                        </div>
-                        <div class="card-bottom">
-                            <div class="price-box">99 €</div>
-                            <a href="https://wa.me/33745709500" class="btn btn-card" data-select="Power BI Débutant">Sélectionner</a>
-                        </div>
-                    </article>
-
-                    <!-- POWER BI INTERMEDIAIRE -->
-                    <article class="course-card reveal" data-category="powerbi">
-                        <div class="card-top">
-                            <span class="tag-cat tag-bi">Power BI</span>
-                            <h3>Power BI Intermédiaire</h3>
-                            <p class="desc">Modélisation de données, schémas en étoile et mise en œuvre des premières mesures en DAX.</p>
-                        </div>
-                        <div class="card-meta">
-                            <div class="meta-item">Durée : <strong>4 séances</strong></div>
-                            <div class="meta-item">Statut : <strong>Disponible</strong></div>
-                        </div>
-                        <div class="card-bottom">
-                            <div class="price-box">149 €</div>
-                            <a href="https://wa.me/33745709500" class="btn btn-card" data-select="Power BI Intermédiaire">Sélectionner</a>
-                        </div>
-                    </article>
-
-                    <!-- STATISTIQUES -->
-                    <article class="course-card reveal" data-category="stats">
-                        <div class="card-top">
-                            <span class="tag-cat tag-stats">Statistiques</span>
-                            <h3>Statistiques pour l’Analyse</h3>
-                            <p class="desc">Principes et concepts statistiques indispensables pour interpréter correctement vos résultats.</p>
-                        </div>
-                        <div class="card-meta">
-                            <div class="meta-item">Durée : <strong>3 séances</strong></div>
-                            <div class="meta-item">Statut : <strong>Disponible</strong></div>
-                        </div>
-                        <div class="card-bottom">
-                            <div class="price-box">79 €</div>
-                            <a href="https://wa.me/33745709500" class="btn btn-card" data-select="Statistiques pour l'Analyse de Données">Sélectionner</a>
-                        </div>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <!-- Section Méthode (sans icônes) -->
-        <section id="advantages" class="advantages section-padding">
-            <div class="container">
-                <div class="section-header text-center reveal">
-                    <h2 class="section-title">Une approche centrée sur la pratique</h2>
-                    <p class="section-subtitle">Des conditions de travail optimales pour acquérir des compétences directement opérationnelles.</p>
-                </div>
-
-                <div class="advantages-grid">
-                    <div class="adv-item reveal">
-                        <h3>Effectifs réduits</h3>
-                        <p>3 personnes maximum par session pour assurer un suivi individuel et répondre précisément à vos blocages.</p>
-                    </div>
-                    <div class="adv-item reveal">
-                        <h3>Cas réels d'entreprise</h3>
-                        <p>Pas d'exercices théoriques abstraits. Les ateliers s'appuient sur des problématiques concrètes du monde professionnel.</p>
-                    </div>
-                    <div class="adv-item reveal">
-                        <h3>Pratique immédiate</h3>
-                        <p>L'apprentissage passe par l'écriture directe de vos requêtes, fonctions et modèles de données lors de chaque séance.</p>
-                    </div>
-                    <div class="adv-item reveal">
-                        <h3>Documentation fournie</h3>
-                        <p>Vous conservez l'accès à l'ensemble des fichiers de travail, scripts types et supports construits ensemble.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Section Packs -->
-        <section id="packs" class="packs section-padding bg-light">
-            <div class="container">
-                <div class="section-header text-center reveal">
-                    <h2 class="section-title">Offres Groupées</h2>
-                    <p class="section-subtitle">Associez plusieurs compétences complémentaires pour un apprentissage complet.</p>
-                </div>
-
-                <div class="packs-grid">
-                    <div class="pack-card reveal">
-                        <h3>Pack Débutant Data Analyst</h3>
-                        <p class="pack-desc">Les bases techniques indispensables pour débuter et structurer vos premières analyses de données.</p>
-                        <ul class="pack-list">
-                            <li>Excel Débutant</li>
-                            <li>SQL Débutant</li>
-                            <li>Power BI Débutant</li>
-                            <li>Statistiques pour l'Analyse</li>
-                        </ul>
-                        <div class="pack-footer">
-                            <div class="pack-price">249 €</div>
-                            <a href="https://wa.me/33745709500" class="btn btn-action" data-select="Pack Débutant Data Analyst">Choisir ce pack</a>
-                        </div>
-                    </div>
-
-                    <div class="pack-card featured reveal">
-                        <h3>Pack Data Analyst Complet</h3>
-                        <p class="pack-desc">Le parcours complet pour acquérir une autonomie totale sur la chaîne de traitement et de visualisation.</p>
-                        <ul class="pack-list">
-                            <li>Excel Débutant + Intermédiaire</li>
-                            <li>SQL Débutant + Intermédiaire</li>
-                            <li>Power BI Débutant + Intermédiaire</li>
-                            <li>Module Statistiques Complet</li>
-                        </ul>
-                        <div class="pack-footer">
-                            <div class="pack-price">399 €</div>
-                            <a href="https://wa.me/33745709500" class="btn btn-action" data-select="Pack Data Analyst Complet">Choisir ce pack</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Section Inscription / Contact -->
-        <section id="contact" class="contact section-padding">
-            <div class="container grid-2">
-                <div class="contact-text reveal">
-                    <h2 class="section-title">Planifier vos séances</h2>
-                    <p class="lead">Pour toute question sur le programme ou pour organiser votre calendrier de formation, vous pouvez me contacter directement.</p>
-                    <p class="lead"><strong>Accompagnement privé :</strong> Des accompagnements privés et sur-mesure sont également possibles — <a href="contact.html">contactez-nous</a> pour un devis personnalisé.</p>
-                    
-                    <div class="direct-channels">
-                        <div class="channel-item">
-                            <div>
-                              <span>Téléphone & WhatsApp</span>
-                              <a href="33 7 45 70 95 00" style="text-decoration: none;">
-                              <strong>33 7 45 70 95 00</strong>
-                                
-                                
-                            </div>
-                        </div>
-                        <div class="channel-item">
-                            <div>
-                                <span>Adresse email</span>
-                                <strong>naisiaamvoula@gmail.com</strong>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="social-links">
-                        <p>Retrouvez-moi également sur les réseaux professionnels :</p>
-                        <div class="social-flex">
-                            <a href="https://www.linkedin.com/in/amvoula-naisia/" target="_blank" rel="noopener" class="social-btn ln">LinkedIn</a>
-                            <a href="https://tiktok.com/@amvoula_naisia" target="_blank" rel="noopener" class="social-btn tk">TikTok</a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="contact-form-holder reveal">
-                    <!-- L'action pointe vers l'API de Web3Forms -->
-<form id="booking-form" action="https://api.web3forms.com/submit" method="POST">
-    
-    <!-- TA CLÉ D'ACCÈS WEB3FORMS CONFIGURÉE -->
-    <input type="hidden" name="access_key" value="ae3072c4-99ee-4fed-8c5e-d42e689ca389">
-    
-    <!-- Personnalisation du sujet de l'e-mail que tu vas recevoir -->
-    <input type="hidden" name="subject" value="Nouvelle inscription / Contact depuis le Portfolio">
-
-    <div class="form-group">
-        <label for="fullname">Nom complet</label>
-        <input type="text" id="fullname" name="Nom" required>
-        <span class="error-msg">Ce champ est requis.</span>
-    </div>
-
-    <div class="form-group">
-        <label for="email">Adresse e-mail</label>
-        <input type="email" id="email" name="Email" required>
-        <span class="error-msg">Veuillez entrer un e-mail valide.</span>
-    </div>
-
-    <div class="form-group">
-        <label for="selectedcourse">Formule souhaitée</label>
-        <select id="selectedcourse" name="Formation_Choisie" required>
-            <option value="">-- Choisissez une option --</option>
-            <option value="Excel Avançé">Excel Débutant</option>
-            <option value="SQL Ecosystem">Excel Intermédiaire</option>
-            <option value="Power BI Mastery">SQL Débutant</option>
-            <option value="Excel Avançé">SQL Intermédiaire</option>
-            <option value="SQL Ecosystem">Power BI Débutant</option>
-            <option value="Power BI Mastery">Power BI Intermédiaire</option>
-            <option value="Power BI Mastery">Statistiques pour l’Analyse</option>
-        </select>
-        <span class="error-msg">Veuillez sélectionner une option.</span>
-    </div>
-
-    <div class="form-group">
-        <label for="message">Votre message</label>
-        <textarea id="message" name="Message" rows="5" required></textarea>
-        <span class="error-msg">Ce champ est requis.</span>
-    </div>
-
-    <button type="submit" class="btn-submit-form">Envoyer ma demande</button>
-    
-    <div id="status-alert" class="alert-box success">
-        Merci ! Votre message a bien été envoyé.
-    </div>
-</form>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer class="site-footer">
-        <div class="container text-center">
-            <p>&copy; 2026 DATA BUSINESS. Tous droits réservés.</p>
-        </div>
-    </footer>
-
-    <button id="scroll-top" aria-label="Remonter en haut">↑</button>
-
-    <script src="script.js"></script>
-</body>
-</html>
+<header><div class="wrap nav"><a class="logo" href="#accueil">AMVOULA NAISIA<small>De la donnée à la décision.</small></a><nav class="links" id="nav"><a href="#actualites">Actualités</a><a href="#tests">Tests & évaluations</a><a href="#formations">Formations</a><a href="#entreprises">Entreprises</a><a href="#realisations">Réalisations</a><a href="#temoignages">Témoignages</a><a href="#apropos">À propos</a><a href="#ressources">Ressources</a></nav><div class="social-nav"><a href="https://www.linkedin.com/in/amvoula-naisia/" target="_blank" rel="noopener" aria-label="LinkedIn AMVOULA NAISIA">LinkedIn ↗</a><a href="https://www.tiktok.com/@amvoula_naisia" target="_blank" rel="noopener" aria-label="TikTok AMVOULA NAISIA">TikTok ↗</a></div><a class="navcta" href="#contact">Prendre rendez-vous ↗</a><button class="menu" id="menu" type="button" aria-label="Ouvrir le menu" aria-expanded="false">☰</button></div></header>
+<main>
+<section class="hero" id="accueil"><div class="wrap hero-grid"><div class="reveal"><div class="eyebrow">DATA ANALYTICS · BUSINESS INTELLIGENCE</div><h1>La donnée éclaire.<br><span>La décision avance.</span></h1><p>Actualités, analyses, formations et conseil : explorez la Data comme un véritable outil de compréhension et de pilotage de l'activité.</p><div class="hero-actions"><a class="btn" href="#actualites">Explorer les actualités ↗</a><a class="btn light" href="#tests">Tester mes connaissances</a></div></div>
+<div class="data-visual reveal"><div class="visual-top"><span><i></i>APERÇU — OFFRES DISPONIBLES</span><span>CATALOGUE DES OFFRES</span></div><div class="kpirow"><div class="kpi"><small>PARCOURS COMPLETS</small><b>02</b><em>Foundations & Advanced</em></div><div class="kpi"><small>FORMATIONS À LA CARTE</small><b>05</b><em>Excel · SQL · Power BI · Python · IA</em></div><div class="kpi"><small>FAMILLES DE SERVICES BI</small><b>06</b><em>Conseil & accompagnement</em></div></div><div class="chartarea"><div class="charttitle">Nos offres de formation par catégorie</div><div class="chart"><i class="bar" style="height:42%"></i><i class="bar" style="height:42%"></i><i class="bar" style="height:100%"></i><i class="bar" style="height:100%"></i><i class="bar" style="height:100%"></i><i class="bar" style="height:100%"></i><i class="bar" style="height:100%"></i></div><div style="display:flex;justify-content:space-between;font-size:8px;color:#777;margin-top:5px"><span>Parcours complets : 2</span><span>Spécialisations : 5</span></div></div><div class="visual-note">DONNÉES → ANALYSE → DÉCISION</div></div></div></section>
+<section id="actualites"><div class="wrap"><div class="sectionhead reveal"><div><div class="kicker">Veille · Décryptage · Pédagogie</div><h2>À la une de la Data</h2><div class="redline"></div></div><p>Une page d'accueil vivante : actualités Data, décryptages métier, conseils pratiques, tendances et contenus pédagogiques.</p></div><div class="newsgrid">
+<article class="news reveal"><div class="newsart"><strong>DATA & DÉCISION</strong></div><div class="newsbody"><div class="meta">Décryptage · 5 min</div><h3>Un tableau de bord ne sert pas à tout montrer. Il sert à faire comprendre.</h3><p>Pourquoi choisir les bons indicateurs est souvent plus important que multiplier les graphiques.</p><a class="link" href="#tests">Lire le décryptage →</a></div></article>
+<article class="news reveal"><div class="newsart"><strong>POWER BI</strong></div><div class="newsbody"><div class="meta">Conseil pratique</div><h3>3 questions avant de créer un rapport</h3><p>Partir du besoin métier, identifier le destinataire et clarifier la décision attendue.</p><a class="link" href="#formations">Découvrir →</a></div></article>
+<article class="news reveal"><div class="newsart"><strong>CARRIÈRE DATA</strong></div><div class="newsbody"><div class="meta">Orientation</div><h3>Data Analyst : au-delà des outils</h3><p>Les compétences qui permettent de passer de la manipulation à l'analyse.</p><a class="link" href="#formations">En savoir plus →</a></div></article>
+</div></div></section>
+<section class="soft" id="tests"><div class="wrap"><div class="sectionhead reveal"><div><div class="kicker">Tests & évaluations</div><h2>Explorez votre potentiel dans la Data</h2><div class="redline"></div></div><p>Des expériences interactives pour découvrir les métiers, évaluer ses connaissances et identifier les compétences à développer.</p></div><div class="pathgrid"><article class="path reveal"><div class="level">TEST 01 · DISPONIBLE</div><h3>Les métiers de la Data Analytics & Business Intelligence sont-ils faits pour moi ?</h3><p>Un test d'auto-exploration pour identifier vos centres d'intérêt, découvrir des métiers à explorer et construire vos prochaines étapes.</p><ul><li>24 questions · 6 dimensions</li><li>Résultats personnalisés calculés automatiquement</li><li>Axes de progression et feuille de route</li><li>Rapport PDF imprimable depuis le bilan</li></ul><a class="btn" href="quiz-01.html">Commencer le test ↗</a></article><article class="path reveal" style="border-style:dashed;background:#fbf9f7"><div class="level" style="color:#777">TEST 02 · EMPLACEMENT RÉSERVÉ</div><h3>Prochainement</h3><p>Un nouvel outil d'évaluation sera ajouté ici. Cette carte est volontairement inactive : aucun lien cassé, aucun contenu fictif.</p><ul><li>Présentation du prochain test</li><li>Objectif et durée</li><li>Accès au questionnaire</li></ul><span class="meta">À VENIR</span></article></div></div></section><section id="formations"><div class="wrap"><div class="sectionhead reveal"><div><div class="kicker">Apprendre par la pratique</div><h2>Choisir son parcours</h2><div class="redline"></div></div><p>Deux parcours de 12 semaines, conçus autour de projets concrets. Les outils sont mobilisés au fil de l'analyse pour répondre à des problématiques métier et éclairer les décisions.</p></div>
+<div class="offer-grid">
+<article class="offer-card reveal"><img class="offer-art" src="site_amvoula_assets/data-analyst-foundations.webp" alt="Affiche du parcours Data Analyst Foundations"><div class="offer-copy"><div class="level">PARCOURS DÉBUTANT · 12 SEMAINES</div><h3>DATA ANALYST FOUNDATIONS</h3><p>Apprendre à comprendre un besoin métier, préparer les données, analyser et interpréter les résultats, créer des tableaux de bord et formuler des recommandations.</p><div class="offer-actions"><a class="btn light" href="site_amvoula_assets/brochure-foundations.docx" download>Télécharger la brochure ↓</a><a class="btn whatsapp" target="_blank" rel="noopener" href="https://wa.me/33745709500?text=Bonjour%20AMVOULA%2C%20je%20souhaite%20des%20informations%20sur%20DATA%20ANALYST%20FOUNDATIONS.">Échanger sur WhatsApp ↗</a></div></div></article>
+<article class="offer-card reveal"><img class="offer-art" src="site_amvoula_assets/data-analyst-advanced.webp" alt="Affiche du parcours Data Analyst Advanced"><div class="offer-copy"><div class="level">PARCOURS INTERMÉDIAIRE / AVANCÉ · 12 SEMAINES</div><h3>DATA ANALYST ADVANCED</h3><p>Approfondir le cadrage métier, fiabiliser les données, construire un diagnostic analytique, développer des solutions BI et argumenter des recommandations.</p><div class="offer-actions"><a class="btn light" href="site_amvoula_assets/brochure-advanced.pdf" download>Télécharger la brochure ↓</a><a class="btn whatsapp" target="_blank" rel="noopener" href="https://wa.me/33745709500?text=Bonjour%20AMVOULA%2C%20je%20souhaite%20des%20informations%20sur%20DATA%20ANALYST%20ADVANCED.">Échanger sur WhatsApp ↗</a></div></div></article>
+</div>
+<div class="sectionhead" style="margin:34px 0 14px"><div><div class="kicker">Spécialisations ciblées</div><h2 style="font-size:27px">Formations Data à la carte</h2></div><p>Excel · SQL · Power BI · Python · Intelligence artificielle</p></div><div class="tiles"><article class="tile"><div class="tileicon">▦</div><h3>Un outil, un objectif métier</h3><p>Des formations ciblées pour développer une compétence ou approfondir un outil dans un contexte concret.</p><div class="offer-actions"><a class="btn light" href="site_amvoula_assets/catalogue-formations-data-a-la-carte.pdf" download>Télécharger le catalogue ↓</a><a class="small-action" target="_blank" rel="noopener" href="https://wa.me/33745709500?text=Bonjour%20AMVOULA%2C%20je%20souhaite%20recevoir%20des%20informations%20sur%20les%20formations%20Data%20%C3%A0%20la%20carte.">Demander sur WhatsApp ↗</a></div></article><article class="tile"><div class="tileicon">⌘</div><h3>Excel & SQL</h3><p>Structurer, fiabiliser, explorer les données et interroger les bases pour extraire l'information utile.</p></article><article class="tile"><div class="tileicon">▥</div><h3>Power BI, Python & IA</h3><p>Analyser, visualiser, automatiser et enrichir les démarches d'analyse selon les objectifs du projet.</p></article></div></div></section>
+<section class="soft" id="entreprises"><div class="wrap"><div class="sectionhead reveal"><div><div class="kicker">Conseil · Analyse · Reporting · Pilotage</div><h2>Vos données, vos enjeux métier</h2><div class="redline"></div></div><p>Des interventions ponctuelles ou un accompagnement régulier, à distance ou sur site, selon le besoin.</p></div><article class="offer-card offer-wide reveal"><img class="offer-art" src="site_amvoula_assets/bi-consulting-entreprises.webp" alt="Offre de conseil en Data Analytics et Business Intelligence pour les entreprises"><div class="offer-copy"><div class="level">ACCOMPAGNEMENT DES ORGANISATIONS</div><h3>DATA ANALYTICS & BI CONSULTING</h3><p>Conseil, analyse, reporting et pilotage : transformer les données de l'entreprise en informations utiles pour comprendre les performances, suivre les indicateurs et prendre des décisions éclairées.</p><div class="offer-actions"><a class="btn" href="mailto:naisiaamvoula@gmail.com?subject=Demande%20de%20renseignement%20%E2%80%94%20Projet%20Data%20Analytics%20%26%20BI&body=Bonjour%20Amvoula%20Naisia%2C%0A%0AJe%20vous%20contacte%20au%20sujet%20d%E2%80%99un%20besoin%20en%20Data%20Analytics%20%26%20BI.%0A%0AVoici%20mon%20besoin%20%3A%0A%0A">Discutons de votre projet ↗</a><a class="btn light" target="_blank" rel="noopener" href="https://wa.me/33745709500?text=Bonjour%20AMVOULA%2C%20je%20souhaite%20%C3%A9changer%20sur%20un%20besoin%20Data%20Analytics%20%26%20BI%20pour%20mon%20entreprise.">WhatsApp ↗</a></div></div></article><div class="offer-note">Interventions ponctuelles ou accompagnement régulier · À distance, sur site ou en mode hybride · Forfait projet, tarif journalier ou abonnement mensuel.</div><div class="tiles" style="margin-top:18px">
+<article class="tile reveal"><div class="tileicon">↗</div><h3>Performance commerciale & financière</h3><p>Comprendre l'évolution du chiffre d'affaires, les ventes, les produits, les clients et la rentabilité lorsque les données de coûts sont disponibles.</p><button class="demo-link" type="button" disabled aria-disabled="true" title="Lien Power BI à ajouter ultérieurement">Voir le dashboard Power BI ↗</button><small class="demo-note">Lien de démonstration à ajouter</small></article>
+<article class="tile reveal"><div class="tileicon">▤</div><h3>Tableaux de bord & reporting</h3><p>Construire des indicateurs lisibles, des rapports fiables et des vues de pilotage adaptées aux décideurs.</p><button class="demo-link" type="button" disabled aria-disabled="true" title="Lien Power BI à ajouter ultérieurement">Découvrir un tableau de bord ↗</button><small class="demo-note">Lien de démonstration à ajouter</small></article>
+<article class="tile reveal"><div class="tileicon">◎</div><h3>Audit & qualité des données</h3><p>Diagnostiquer, nettoyer, harmoniser et structurer les sources pour sécuriser les analyses.</p><button class="demo-link" type="button" disabled aria-disabled="true" title="Lien de démonstration à ajouter ultérieurement">Voir un exemple de réalisation ↗</button><small class="demo-note">Lien de démonstration à ajouter</small></article>
+</div><p class="meta" style="margin-top:16px">Missions complètes BI · Interventions ciblées · Forfait projet · Tarif journalier · Accompagnement mensuel</p></div></section>
+<section id="realisations"><div class="wrap"><div class="sectionhead reveal"><div><div class="kicker">Projets & visualisation</div><h2>La Data en situation</h2><div class="redline"></div></div><p>Chaque réalisation doit expliquer le contexte, la question métier, les indicateurs choisis et les enseignements issus de l'analyse.</p></div><div class="dashgrid">
+<div class="dashcard reveal"><div class="dashmock"><div class="dside"></div><div class="dmain"><div class="dmetrics"><i></i><i></i><i></i></div><div class="dchart"><i style="height:34%"></i><i style="height:57%"></i><i style="height:48%"></i><i style="height:82%"></i><i style="height:64%"></i><i style="height:94%"></i></div></div></div><b>Performance commerciale</b><small>Ventes · Évolution · Objectifs</small></div>
+<div class="dashcard reveal"><div class="dashmock"><div class="dside"></div><div class="dmain"><div class="dmetrics"><i></i><i></i><i></i></div><div class="dchart"><i style="height:64%"></i><i style="height:42%"></i><i style="height:84%"></i><i style="height:58%"></i><i style="height:73%"></i><i style="height:93%"></i></div></div></div><b>Analyse financière</b><small>Indicateurs · Variations · Suivi</small></div>
+<div class="dashcard reveal"><div class="dashmock"><div class="dside"></div><div class="dmain"><div class="dmetrics"><i></i><i></i><i></i></div><div class="dchart"><i style="height:75%"></i><i style="height:49%"></i><i style="height:89%"></i><i style="height:63%"></i><i style="height:78%"></i><i style="height:44%"></i></div></div></div><b>Analyse des ventes par segment</b><small>Produits · Clients · Tendances</small></div></div><p class="meta" style="margin-top:13px">Maquettes de démonstration — à remplacer par tes tableaux de bord et projets authentiques.</p></div></section>
+<section class="soft" id="temoignages"><div class="wrap"><div class="sectionhead reveal"><div><div class="kicker">Retours d'expérience</div><h2>Ils partagent leur expérience</h2><div class="redline"></div></div><p>Un espace pour publier des témoignages authentiques d'apprenants, de participants ou de partenaires, avec leur accord.</p></div><div class="testimonials">
+<article class="quote reveal"><p>« Votre retour d'expérience sur la formation sera présenté ici, avec les bénéfices concrets et les compétences développées. »</p><span class="pending">Emplacement témoignage apprenant</span><br><small>Prénom · Formation suivie · Avec autorisation</small></article>
+<article class="quote reveal"><p>« Un témoignage pourra décrire la qualité de l'accompagnement, la pédagogie et la mise en pratique. »</p><span class="pending">Emplacement témoignage participant</span><br><small>Prénom · Contexte · Avec autorisation</small></article>
+<article class="quote reveal"><p>« Un retour d'entreprise pourra illustrer le besoin traité, la collaboration et les livrables réalisés. »</p><span class="pending">Emplacement témoignage entreprise</span><br><small>Nom ou fonction · Avec autorisation</small></article>
+</div></div></section>
+<section id="apropos"><div class="wrap aboutgrid"><div class="aboutphoto reveal">EMPLACEMENT<br>PHOTO PROFESSIONNELLE<br>AMVOULA NAISIA</div><div class="aboutcopy reveal"><div class="kicker">À propos</div><h2>Rendre la Data compréhensible et exploitable.</h2><div class="redline"></div><p>Analyste de données, formatrice et consultante en Business Intelligence, je m'intéresse à la manière dont les données peuvent éclairer les problématiques métier et soutenir la prise de décision.</p><p>Mon approche associe compréhension du besoin, préparation des données, analyse, visualisation et interprétation. Les outils sont des moyens ; la valeur réside dans les questions posées et les décisions rendues possibles.</p><a class="link" href="#contact">En savoir plus sur mon parcours →</a></div></div></section>
+<section class="dark" id="ressources"><div class="wrap"><div class="sectionhead reveal"><div><div class="kicker">Bibliothèque Data</div><h2>Ressources à consulter</h2><div class="redline"></div></div><p>Retrouver les documents utiles pour choisir une formation, préparer un apprentissage ou approfondir un sujet.</p></div><div class="resourcegrid"><div class="resource reveal"><b>Brochures de formation</b><p>Parcours Data Analyst et spécialisations par outil.</p><a href="#formations">Consulter les brochures ↗</a></div><div class="resource reveal"><b>Guides & fiches pratiques</b><p>Repères, méthodes et supports pédagogiques.</p><a href="#contact">Voir les ressources ↗</a></div><div class="resource reveal"><b>Glossaire Data</b><p>Notions clés de l'analyse et de la Business Intelligence.</p><a href="#contact">Explorer le glossaire ↗</a></div></div></div></section>
+<section id="contact"><div class="wrap contactgrid"><div class="contactinfo reveal"><div class="kicker">Contact & rendez-vous</div><h2>Parlons de votre projet.</h2><div class="redline"></div><p>Une question sur les formations ? Un besoin d'analyse ou de reporting dans votre entreprise ? Choisissez le sujet de votre demande et nous pourrons organiser un échange.</p><p><b>E-mail professionnel :</b><br><a class="contact-email" href="mailto:naisiaamvoula@gmail.com?subject=Prise%20de%20contact%20%E2%80%94%20AMVOULA%20NAISIA">naisiaamvoula@gmail.com</a></p><p><b>Réservation :</b> emplacement prévu pour intégrer Calendly ou un calendrier de rendez-vous.</p><a class="btn whatsapp" target="_blank" rel="noopener" href="https://wa.me/33745709500?text=Bonjour%20AMVOULA%2C%20je%20souhaite%20%C3%A9changer%20avec%20vous%20au%20sujet%20d%27une%20formation%20ou%20d%27un%20besoin%20BI.">Écrire sur WhatsApp ↗</a></div><form class="form reveal" id="contact-form" action="https://api.web3forms.com/submit" method="POST"><input type="hidden" name="access_key" value="ae3072c4-99ee-4fed-8c5e-d42e689ca389"><input type="hidden" name="subject" value="Nouvelle demande depuis amvoulanaisia.com"><input required name="Nom" autocomplete="name" aria-label="Votre nom" placeholder="Votre nom"><input required type="email" name="Email" autocomplete="email" aria-label="Votre adresse e-mail" placeholder="Votre adresse e-mail"><select required name="Objet" aria-label="Objet de la demande"><option value="">Objet de la demande</option><option>Formation Data Analyst</option><option>Formation à la carte</option><option>Prestation entreprise / BI</option><option>Autre demande</option></select><textarea required name="Message" aria-label="Votre message" placeholder="Décrivez brièvement votre besoin"></textarea><button class="btn" type="submit">Envoyer ma demande</button><a class="btn whatsapp" style="text-align:center" target="_blank" rel="noopener" href="https://wa.me/33745709500?text=Bonjour%20AMVOULA%2C%20je%20souhaite%20vous%20contacter%20au%20sujet%20de%20votre%20activit%C3%A9%20Data.">Continuer sur WhatsApp ↗</a><small id="formmsg" role="status" style="color:var(--teal)"></small></form></div></section>
+</main><footer class="footer"><div class="wrap footrow"><b>AMVOULA NAISIA — De la donnée à la décision.</b><span>Data Analytics · Business Intelligence · Formation · Conseil</span><div class="footlinks"><a href="https://www.linkedin.com/in/amvoula-naisia/" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://www.tiktok.com/@amvoula_naisia" target="_blank" rel="noopener">TikTok ↗</a><a href="atelier-excel.html">Atelier Excel (août 2026)</a><a href="mailto:naisiaamvoula@gmail.com">E-mail ↗</a><a href="https://wa.me/33745709500" target="_blank" rel="noopener">WhatsApp ↗</a></div><span>Mentions légales · Confidentialité</span><span>© 2026</span></div></footer>
+<script>
+const menuBtn=document.getElementById("menu"),navEl=document.getElementById("nav");
+menuBtn.onclick=()=>menuBtn.setAttribute("aria-expanded",navEl.classList.toggle("open"));
+document.querySelectorAll(".links a").forEach(a=>a.onclick=()=>{navEl.classList.remove("open");menuBtn.setAttribute("aria-expanded","false")});
+// Envoi du formulaire via Web3Forms (service déjà utilisé par la version précédente du site)
+const contactForm=document.getElementById("contact-form"),formMsg=document.getElementById("formmsg");
+contactForm.addEventListener("submit",async e=>{
+  e.preventDefault();
+  const btn=contactForm.querySelector("button[type=submit]");
+  const show=(text,ok)=>{formMsg.textContent=text;formMsg.style.color=ok?"var(--teal)":"var(--red)"};
+  btn.disabled=true;show("Envoi en cours…",true);
+  try{
+    const r=await fetch(contactForm.action,{method:"POST",headers:{Accept:"application/json"},body:new FormData(contactForm)});
+    if(!r.ok)throw new Error(r.status);
+    contactForm.reset();show("Merci ! Votre message a bien été envoyé.",true);
+  }catch(err){show("L'envoi a échoué. Réessayez ou écrivez-moi par e-mail ou WhatsApp.",false)}
+  finally{btn.disabled=false}
+});
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add("show");observer.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));
+</script></body></html>

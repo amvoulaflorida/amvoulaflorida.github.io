@@ -1,0 +1,5 @@
+# Ne jamais convertir les fins de ligne de ces fichiers
+*.pdf binary
+*.docx binary
+*.webp binary
+*.png binary
