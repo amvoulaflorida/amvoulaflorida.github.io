@@ -19,6 +19,16 @@ document.querySelectorAll("[data-powerbi]").forEach(btn => {
   btn.replaceWith(a);
 });
 
+// Inscription à Data Analyst Foundations : adresse à renseigner dans lien-inscription.js
+document.querySelectorAll("[data-inscription]").forEach(btn => {
+  const url = window.LIEN_INSCRIPTION || "";
+  if (!/^https:\/\//.test(url)) return;
+  const a = document.createElement("a");
+  a.className = "btn"; a.href = url; a.target = "_blank"; a.rel = "noopener";
+  a.textContent = "S'inscrire ↗";
+  btn.replaceWith(a);
+});
+
 // Un lien vers une semaine ou un programme ouvre le volet correspondant
 const openTarget = () => {
   const t = location.hash && document.getElementById(location.hash.slice(1));
