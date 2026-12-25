@@ -5,4 +5,4 @@
   et ouvre le lien dans un nouvel onglet.
   Exemple : window.LIEN_INSCRIPTION = "https://exemple.com/mon-formulaire";
 */
-window.LIEN_INSCRIPTION = "";
+window.LIEN_INSCRIPTION = "https://tally.so/r/4ajReB";
